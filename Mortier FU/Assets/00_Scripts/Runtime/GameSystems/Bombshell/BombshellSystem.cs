@@ -190,7 +190,7 @@ namespace MortierFu
             
             if (bombshell.Bounces > 0)
             {
-                Logs.LogError($" bounces : {bombshell.Bounces}");
+               // Logs.LogError($" bounces : {bombshell.Bounces}");
                 AudioService.PlayOneShot(AudioService.FMODEvents.SFX_Augment_Bounce, impactPoint);
             }
 
